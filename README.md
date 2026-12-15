@@ -19,7 +19,7 @@ evidence + attestation model to Stellar classic, where anchoring costs a
 fraction of a cent and settles in seconds — the right shape for receipts an
 agent might issue hundreds of times a day.
 
-## Quickstart
+## How to run
 
 Requires Node.js >= 22.12. No API keys, no secrets, no real funds — the demo
 creates its own Stellar **testnet** accounts and funds them via friendbot.
