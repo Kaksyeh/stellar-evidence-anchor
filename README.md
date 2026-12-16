@@ -19,6 +19,8 @@ evidence + attestation model to Stellar classic, where anchoring costs a
 fraction of a cent and settles in seconds — the right shape for receipts an
 agent might issue hundreds of times a day.
 
+Demo video: https://youtu.be/ExoO0wWxtn8
+
 ## How to run
 
 Requires Node.js >= 22.12. No API keys, no secrets, no real funds — the demo
